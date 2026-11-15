@@ -1,0 +1,15 @@
+
+{
+  "manifest_version": 3,
+  "name": "COEP Feedback Autofill",
+  "version": "1.0.0",
+  "description": "Automatically fills COEP semester feedback forms.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "COEP Feedback Autofill"
+  }
+}
